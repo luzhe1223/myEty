@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>词源探索 - 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="card-header">
+        <span class="card-icon">⚙️</span>
+        <h1>词源探索 - 设置</h1>
+      </div>
+
+      <!-- API Key 设置 -->
+      <div class="section">
+        <h2 class="section-title">DeepSeek API Key</h2>
+        <p class="section-desc">
+          本插件使用 DeepSeek AI 提供词源分析服务。请输入你的 DeepSeek API Key。
+          <br>可在 <a href="https://platform.deepseek.com/api_keys" target="_blank" class="link">DeepSeek 开放平台</a> 获取 API Key。
+        </p>
+        <div class="input-group">
+          <input
+            type="password"
+            id="apiKeyInput"
+            class="input"
+            placeholder="sk-xxxxxxxxxxxxxxxxxxxxxxxx"
+            autocomplete="off"
+          />
+          <button id="toggleVisibility" class="toggle-btn" title="显示/隐藏">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+        <div class="btn-group">
+          <button id="saveBtn" class="btn btn-primary">保存</button>
+          <button id="testBtn" class="btn btn-secondary">测试连接</button>
+        </div>
+        <div id="statusMsg" class="status-msg" style="display:none;"></div>
+      </div>
+
+      <!-- 使用说明 -->
+      <div class="section">
+        <h2 class="section-title">使用说明</h2>
+        <div class="help-content">
+          <div class="help-item">
+            <span class="help-icon">🔍</span>
+            <div>
+              <strong>搜索单词</strong>
+              <p>点击工具栏图标，输入任意英文单词，选择分析类型后按回车搜索。</p>
+            </div>
+          </div>
+          <div class="help-item">
+            <span class="help-icon">🌱</span>
+            <div>
+              <strong>起源分析</strong>
+              <p>追溯单词最早的可追溯起源，包括词根、原始含义和文化背景。</p>
+            </div>
+          </div>
+          <div class="help-item">
+            <span class="help-icon">🔄</span>
+            <div>
+              <strong>演变分析</strong>
+              <p>分析单词在历史中的语义转变、重大转折点和变化驱动力。</p>
+            </div>
+          </div>
+          <div class="help-item">
+            <span class="help-icon">📅</span>
+            <div>
+              <strong>年代史</strong>
+              <p>提供完整的按时间顺序排列的时间线，涵盖所有已知含义。</p>
+            </div>
+          </div>
+          <div class="help-item">
+            <span class="help-icon">📖</span>
+            <div>
+              <strong>维特根斯坦哲学</strong>
+              <p>每次分析融入维特根斯坦语言哲学的洞察，探索"语言游戏"和"意义即使用"。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 关于 -->
+      <div class="section">
+        <h2 class="section-title">关于</h2>
+        <p class="section-desc">
+          词源探索 v1.0.0 — 一款基于 AI 的英文词源探索工具。
+          <br>由 DeepSeek AI 提供智能分析，结果仅供参考和学习使用。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
